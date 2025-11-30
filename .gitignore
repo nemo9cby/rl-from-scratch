@@ -1,0 +1,21 @@
+# uv / virtual envs
+.venv/
+.uv/
+venv/
+env/
+.python-env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pdb
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
